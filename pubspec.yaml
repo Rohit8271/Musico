@@ -1,0 +1,65 @@
+name: myusic
+description: "Musico — a dark-themed local music player."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For the Neumorphic UI
+  flutter_neumorphic: ^3.2.0
+
+  # Audio playback
+  just_audio: ^0.9.34
+  audio_service: ^0.18.9
+
+  # Music file scanning
+  on_audio_query: ^2.9.0
+
+  # Lyrics fetching (LRCLIB)
+  http: ^1.1.0
+
+  # Caching extracted album art for the media notification
+  path_provider: ^2.1.0
+
+  # Permissions
+  permission_handler: ^12.0.1
+
+  # State management
+  provider: ^6.0.5
+
+  # UI helpers
+  cached_network_image: ^3.2.3
+
+  # Logging
+  logging: ^1.1.1
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/musico_icon.png
+
+# App launcher icon generated from the Musico logo.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/musico_icon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  background_color_ios: "#FFFFFF"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/musico_icon.png"
